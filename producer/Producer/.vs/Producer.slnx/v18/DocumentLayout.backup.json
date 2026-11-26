@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mauricio Marcos\\Downloads\\CP\\projetos\\Csharp\\messageria\\producer\\Producer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE24477C-B69A-44FA-B925-B52F13E5D1EE}|ProducerConsole\\ProducerConsole.csproj|c:\\users\\mauricio marcos\\downloads\\cp\\projetos\\csharp\\messageria\\producer\\producer\\producerconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE24477C-B69A-44FA-B925-B52F13E5D1EE}|ProducerConsole\\ProducerConsole.csproj|solutionrelative:producerconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mauricio Marcos\\Downloads\\CP\\projetos\\Csharp\\messageria\\producer\\Producer\\ProducerConsole\\Program.cs",
+              "RelativeDocumentMoniker": "ProducerConsole\\Program.cs",
+              "ToolTip": "C:\\Users\\Mauricio Marcos\\Downloads\\CP\\projetos\\Csharp\\messageria\\producer\\Producer\\ProducerConsole\\Program.cs",
+              "RelativeToolTip": "ProducerConsole\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T22:50:00.447Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

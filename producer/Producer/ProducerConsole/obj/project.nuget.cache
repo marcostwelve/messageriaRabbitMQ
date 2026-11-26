@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "bI8zS9EznrQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mauricio Marcos\\Downloads\\CP\\projetos\\Csharp\\messageria\\producer\\Producer\\ProducerConsole\\ProducerConsole.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mauricio Marcos\\.nuget\\packages\\rabbitmq.client\\7.3.0\\rabbitmq.client.7.3.0.nupkg.sha512",
+    "C:\\Users\\Mauricio Marcos\\.nuget\\packages\\system.threading.ratelimiting\\8.0.0\\system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
